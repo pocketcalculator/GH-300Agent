@@ -1,8 +1,12 @@
-import './App.css'
+import { Link } from 'react-router-dom';
+import './App.css';
 
 function App() {
   return (
     <>
+      <nav>
+        <Link to="/">Home</Link> | <Link to="/privacy">Privacy</Link>
+      </nav>
       <h1 style={{
         color: 'darkred',
         fontWeight: 'bold',
@@ -16,4 +20,4 @@ function App() {
   )
 }
 
-export default App
+export default App;

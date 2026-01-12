@@ -1,0 +1,72 @@
+[
+  {
+    "FirstName": "John",
+    "LastName": "Doe",
+    "HiringDate": "2023-01-15",
+    "Department": "Engineering",
+    "Job Title": "Software Engineer"
+  },
+  {
+    "FirstName": "Jane",
+    "LastName": "Smith",
+    "HiringDate": "2022-11-20",
+    "Department": "Marketing",
+    "Job Title": "Marketing Manager"
+  },
+  {
+    "FirstName": "Peter",
+    "LastName": "Jones",
+    "HiringDate": "2023-03-10",
+    "Department": "Sales",
+    "Job Title": "Sales Representative"
+  },
+  {
+    "FirstName": "Mary",
+    "LastName": "Williams",
+    "HiringDate": "2021-08-01",
+    "Department": "Human Resources",
+    "Job Title": "HR Generalist"
+  },
+  {
+    "FirstName": "David",
+    "LastName": "Brown",
+    "HiringDate": "2023-05-22",
+    "Department": "Engineering",
+    "Job Title": "QA Engineer"
+  },
+  {
+    "FirstName": "Susan",
+    "LastName": "Miller",
+    "HiringDate": "2020-02-18",
+    "Department": "Finance",
+    "Job Title": "Accountant"
+  },
+  {
+    "FirstName": "Michael",
+    "LastName": "Davis",
+    "HiringDate": "2023-09-01",
+    "Department": "Engineering",
+    "Job Title": "DevOps Engineer"
+  },
+  {
+    "FirstName": "Jennifer",
+    "LastName": "Wilson",
+    "HiringDate": "2022-07-14",
+    "Department": "Customer Support",
+    "Job Title": "Support Specialist"
+  },
+  {
+    "FirstName": "Christopher",
+    "LastName": "Taylor",
+    "HiringDate": "2023-11-01",
+    "Department": "Engineering",
+    "Job Title": "Frontend Developer"
+  },
+  {
+    "FirstName": "Jessica",
+    "LastName": "Anderson",
+    "HiringDate": "2021-05-12",
+    "Department": "Product Management",
+    "Job Title": "Product Manager"
+  }
+]
